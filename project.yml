@@ -1,0 +1,49 @@
+name: CornerCue
+options:
+  bundleIdPrefix: us.jeffersondavis
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  CornerCue:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+        excludes: ["**/*.new"]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: CornerCue
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIBackgroundModes: [location, audio]
+        NSSpeechRecognitionUsageDescription: CornerCue understands spoken commands like "take me home". Speech is processed on your phone when possible.
+        NSCameraUsageDescription: CornerCue's camera helper describes walk signals, crosswalks, signs and obstacles in front of you. Images are analyzed on your phone and never saved or sent anywhere.
+        NSMicrophoneUsageDescription: CornerCue listens for traffic, sirens and trains while you walk. Sound is analyzed on your phone and never recorded or sent anywhere.
+        NSLocationWhenInUseUsageDescription: CornerCue uses your location to tell you about intersections ahead while you walk, even with your phone in your pocket.
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.navigation
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: us.jeffersondavis.cornercue
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_NAME: CornerCue
+        SWIFT_VERSION: "5.0"
+        DEVELOPMENT_TEAM: FMUGUG7SGY
+        CODE_SIGN_STYLE: Automatic
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  CornerCue:
+    build:
+      targets:
+        CornerCue: all
+    run:
+      config: Debug
+    archive:
+      config: Release
