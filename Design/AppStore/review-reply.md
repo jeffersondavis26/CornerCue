@@ -1,0 +1,13 @@
+1. Screen recording: attached, captured on iPhone 16 Pro running the latest iOS. It starts at launch and shows the Safety Notice, Start Walking, spoken intersection announcements, Settings, Camera and Share Location. CornerCue has no accounts, no user-generated content and no paid content.
+
+2. Purpose and audience: CornerCue is a free accessibility app for people who are blind or have low vision and walk with a white cane or guide dog. Sighted pedestrians see what kind of intersection is coming: whether it has traffic signals or stop signs, crosswalks, accessible pedestrian signals, tactile paving and how many lanes. Blind pedestrians usually do not know this until they arrive. As the user walks, CornerCue announces the next intersection by speech and vibration before they reach it, so they can plan their crossing with their own orientation and mobility skills. It also gives veer alerts while crossing, nearby bus stops, spoken walking directions to saved places through Siri, and a camera that describes walk signals, crosswalks, signs and obstacles. The app is built for VoiceOver and was made by a blind developer. CornerCue never tells the user when it is safe to cross. Users must accept a safety notice saying so before they can use it.
+
+3. Setup: No login, account or sample files are needed. Launch the app and press "I Understand and Agree" on the Safety Notice. Press Start Walking and allow location access. Walk outdoors on a street with intersections, and CornerCue speaks each intersection as it approaches. In Xcode or the Simulator, a simulated location route along city streets works too. Press Camera and hold the phone upright to hear descriptions of what it sees. Settings lets the user choose alerts, save places and save offline areas.
+
+4. External services: OpenStreetMap data, downloaded from the public Overpass API (overpass-api.de, with overpass.private.coffee as a backup), for intersection, crosswalk, signal and bus stop information. Apple MapKit for walking directions and place search. Apple Core Location, Vision, AVFoundation speech, Speech and App Intents (Siri), all on device. No accounts, analytics, advertising, payment or AI services, and no data is sent to the developer.
+
+5. Regions: The app works the same in all regions where it is offered. How much detail it gives depends on how complete OpenStreetMap data is in each area.
+
+6. Regulated industry and third-party material: Not applicable. Map data comes from OpenStreetMap under the Open Database License and is credited in the app ("Map data © OpenStreetMap contributors").
+
+7. In-App Purchase: None. CornerCue is free with no purchases, subscriptions or ads.
