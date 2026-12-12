@@ -12,3 +12,9 @@ CornerCue.xcodeproj/
 .DS_Store
 ._*
 *.new
+
+# Private review recordings
+*.mp4
+*.MP4
+*.mov
+*.MOV
