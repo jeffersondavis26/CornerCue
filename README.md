@@ -30,6 +30,8 @@ In Debug builds, the launch argument `-osmFile <path>` loads a saved Overpass JS
 ## Privacy
 No accounts, ads, analytics or tracking. See [PRIVACY.md](PRIVACY.md).
 
+Accessibility features: see [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
 ## Links
 - [Support](https://jeffersondavis.us/cornercue-support/)
 - [Privacy policy](https://jeffersondavis.us/cornercue-privacy/)
